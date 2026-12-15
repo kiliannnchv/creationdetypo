@@ -28,3 +28,9 @@ Puis ouvrir http://localhost:3000.
 - `src/components/` : écrans (accueil, éditeur, spécimen), grille de dessin et rendu du texte.
 
 Stack : Next.js 16, React 19, TypeScript.
+
+## Déploiement
+
+Le site est publié sur GitHub Pages : https://kiliannnchv.github.io/creationdetypo/
+
+Le workflow `.github/workflows/deploy.yml` compile le site en export statique (`next build` → dossier `out`) et le publie à chaque push sur `main`. Dans les paramètres du dépôt, *Settings → Pages → Source* doit être réglé sur **GitHub Actions**.
